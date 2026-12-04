@@ -1,0 +1,26 @@
+{
+	"schemaVersion": 1,
+	"id": "realisticfluids",
+	"version": "${version}",
+	"name": "Realistic Fluids",
+	"description": "Mass-conserving water and lava with viscous lava, evaporating puddles, shoreline foam, waterfall spray and realistic bubbles. Keeps vanilla fluid blocks so Iris shader packs keep working.",
+	"authors": ["You"],
+	"license": "CC0-1.0",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["com.realisticfluids.RealisticFluids"],
+		"client": ["com.realisticfluids.client.RealisticFluidsClient"],
+		"modmenu": ["com.realisticfluids.client.modmenu.ModMenuIntegration"]
+	},
+	"mixins": ["realisticfluids.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"modmenu": "*",
+		"iris": "*"
+	}
+}
